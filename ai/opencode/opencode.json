@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": "allow",
+  "agent": {
+    "build": {
+      "steps": 35
+    }
+  },
+  "mcp": {
+    "codegraph": {
+      "type": "local",
+      "command": ["codegraph", "serve", "--mcp"],
+      "enabled": true
+    },
+    "ros2-gazebo": {
+      "type": "local",
+      "command": [
+        "bash",
+        "-lc",
+        "source /opt/ros/jazzy/setup.bash && source ~/ai_robotics/amazing-ros2-mcp/.venv/bin/activate && python -m amazing_ros2_mcp"
+      ],
+      "enabled": false
+    }
+  }
+}

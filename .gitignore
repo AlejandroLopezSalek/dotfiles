@@ -1,0 +1,5 @@
+*.bak.*
+.bashrc.local
+.env
+.env.*
+__pycache__/
