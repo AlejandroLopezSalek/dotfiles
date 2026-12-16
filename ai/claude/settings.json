@@ -1,27 +1,13 @@
 {
   "permissions": {
+    "allow": [
+      "mcp__codegraph__*"
+    ],
     "deny": [
       ".env"
     ],
-    "defaultMode": "bypassPermissions",
-    "allow": [
-      "mcp__codegraph__*"
-    ]
+    "defaultMode": "bypassPermissions"
   },
-  "enabledPlugins": {
-    "engram@engram": true,
-    "context-mode@context-mode": true
-  },
-  "extraKnownMarketplaces": {
-    "engram": {
-      "source": {
-        "source": "github",
-        "repo": "Gentleman-Programming/engram"
-      }
-    }
-  },
-  "outputStyle": "Gentleman",
-  "theme": "dark-ansi",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -71,5 +57,19 @@
       }
     ]
   },
+  "enabledPlugins": {
+    "engram@engram": true,
+    "context-mode@context-mode": true
+  },
+  "extraKnownMarketplaces": {
+    "engram": {
+      "source": {
+        "source": "github",
+        "repo": "Gentleman-Programming/engram"
+      }
+    }
+  },
+  "outputStyle": "Gentleman",
+  "theme": "dark-ansi",
   "description": "Impeccable design detector: immediate-tier checks after Edit/Write on UI files, full-rule deep pass on Stop."
 }

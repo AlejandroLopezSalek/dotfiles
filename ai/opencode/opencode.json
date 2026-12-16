@@ -7,6 +7,11 @@
     }
   },
   "mcp": {
+    "engram": {
+      "type": "local",
+      "command": ["/usr/local/bin/engram", "mcp", "--tools=agent"],
+      "enabled": true
+    },
     "codegraph": {
       "type": "local",
       "command": ["codegraph", "serve", "--mcp"],

@@ -111,12 +111,10 @@ alias py='python3'
 alias alert='notify-send --urgency=low -i "$([ $? = 0 ] && echo terminal || echo error)" "$(history|tail -n1|sed -e '\''s/^\s*[0-9]\+\s*//;s/[;&|]\s*alert$//'\'')"'
 
 # Navigate to Windows Desktop easily
-if [ -d "/mnt/c/Users/aleja/Desktop" ]; then
-    alias desktop='cd /mnt/c/Users/aleja/Desktop'
-fi
+alias desktop='cd /mnt/c/Users/aleja/Desktop'
 
 # --- Robotics / ROS2 ---
-[ -f /opt/ros/jazzy/setup.bash ] && source /opt/ros/jazzy/setup.bash
+alias ros='source /opt/ros/jazzy/setup.bash && echo "ROS2 Jazzy loaded"'
 [ -x "$HOME/ai_robotics/start_sim.sh" ] && alias sim='~/ai_robotics/start_sim.sh'
 
 # --- Functions ---
