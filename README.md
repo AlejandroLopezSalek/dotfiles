@@ -17,6 +17,7 @@ show up in `git status`. Secrets and machine-specific overrides (`~/.bashrc.loca
 | `git/gitconfig` | `~/.gitconfig` | symlink |
 | `gh/config.yml` | `~/.config/gh/config.yml` | symlink |
 | `ai/claude/settings.json` | `~/.claude/settings.json` | symlink |
+| `ai/gemini/mcp_config.json` | `~/.gemini/config/mcp_config.json` | symlink |
 | `ai/opencode/opencode.json` | `~/.config/opencode/opencode.json` | symlink |
 | `ai/opencode/AGENTS.md` | `~/.config/opencode/AGENTS.md` | symlink |
 | `ai/gga/config` | `~/.config/gga/config` | symlink |
@@ -59,7 +60,20 @@ Flags:
 `--dry-run` also works with `--clean-backups`. Cleanup only matches backups of
 the linked destinations (`<name>.bak.<14-digit timestamp>`).
 
-## 3. Local secrets
+## 3. CLI-Anything Tools (New PC Bootstrap)
+
+All 82 installed CLI-Anything harnesses and their hardware tiers (`light`/`cloud` vs `heavy`) are documented in [`ai/cli-anything-catalog.md`](ai/cli-anything-catalog.md).
+
+To install `cli-anything-hub`, all `cli-hub` harnesses from the catalog, and the 4 `uv tool install` packages on a new PC:
+
+```bash
+./bootstrap-cli-anything.sh --dry-run        # preview commands
+./bootstrap-cli-anything.sh                  # install harnesses
+./bootstrap-cli-anything.sh --with-media     # also install ffmpeg, sox, inkscape
+./bootstrap-cli-anything.sh --with-heavy     # also install blender, kdenlive, obs-studio + AI notes
+```
+
+## 4. Local secrets
 
 - **`~/.bashrc.local`** — Put API keys (e.g. `GEMINI_API_KEY`) and
   machine-specific environment variables here. `bashrc` sources it automatically

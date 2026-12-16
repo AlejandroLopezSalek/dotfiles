@@ -1,0 +1,51 @@
+{
+  "mcpServers": {
+    "cloudflare": {
+      "disabled": true,
+      "serverUrl": "https://mcp.cloudflare.com/mcp"
+    },
+    "codegraph": {
+      "args": [
+        "serve",
+        "--mcp"
+      ],
+      "command": "codegraph",
+      "disabled": true
+    },
+    "context-mode": {
+      "command": "context-mode",
+      "disabled": true,
+      "env": {
+        "CONTEXT_MODE_PLATFORM": "antigravity-cli"
+      }
+    },
+    "context7": {
+      "disabled": true,
+      "serverUrl": "https://mcp.context7.com/mcp"
+    },
+    "deepwiki": {
+      "serverUrl": "https://mcp.deepwiki.com/mcp"
+    },
+    "exa": {
+      "serverUrl": "https://mcp.exa.ai/mcp"
+    },
+    "playwright": {
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--cdp-endpoint",
+        "http://localhost:9223"
+      ],
+      "command": "npx",
+      "disabled": false
+    },
+    "tmux": {
+      "args": [
+        "-y",
+        "tmux-mcp"
+      ],
+      "command": "npx",
+      "disabled": true
+    }
+  }
+}

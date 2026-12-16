@@ -44,6 +44,7 @@ LINKS=(
     ".gitconfig|git/gitconfig"
     ".config/gh/config.yml|gh/config.yml"
     ".claude/settings.json|ai/claude/settings.json"
+    ".gemini/config/mcp_config.json|ai/gemini/mcp_config.json"
     ".config/opencode/opencode.json|ai/opencode/opencode.json"
     ".config/opencode/AGENTS.md|ai/opencode/AGENTS.md"
     ".config/gga/config|ai/gga/config"
